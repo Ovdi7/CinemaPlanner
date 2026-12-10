@@ -1,0 +1,34 @@
+[
+  {
+    "Id": 1,
+    "FilmId": 6,
+    "HallId": 2,
+    "Start": "2026-12-14T10:00:00+02:00",
+    "Price": 200,
+    "SoldTickets": 0
+  },
+  {
+    "Id": 2,
+    "FilmId": 3,
+    "HallId": 2,
+    "Start": "2026-12-14T13:00:00+02:00",
+    "Price": 100,
+    "SoldTickets": 0
+  },
+  {
+    "Id": 3,
+    "FilmId": 1,
+    "HallId": 1,
+    "Start": "2026-12-14T16:00:00+02:00",
+    "Price": 180,
+    "SoldTickets": 0
+  },
+  {
+    "Id": 4,
+    "FilmId": 2,
+    "HallId": 1,
+    "Start": "2026-12-14T20:00:00+02:00",
+    "Price": 160,
+    "SoldTickets": 100
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "$type": "movie",
+    "Director": "Дені Вільнев",
+    "AgeLimit": 12,
+    "Kind": 0,
+    "KindName": "Фільм",
+    "Details": "Режисер: Дені Вільнев, 12+",
+    "ScheduleRule": "фільми показують з 09:00",
+    "Id": 1,
+    "Title": "Дюна: частина друга",
+    "RunningMinutes": 166
+  },
+  {
+    "$type": "movie",
+    "Director": "Тодд Філліпс",
+    "AgeLimit": 18,
+    "Kind": 0,
+    "KindName": "Фільм",
+    "Details": "Режисер: Тодд Філліпс, 18+",
+    "ScheduleRule": "фільми 18+ показують з 18:00",
+    "Id": 2,
+    "Title": "Джокер",
+    "RunningMinutes": 122
+  },
+  {
+    "$type": "documentary",
+    "Topic": "Природа",
+    "Kind": 1,
+    "KindName": "Документальний",
+    "Details": "Тема: Природа",
+    "ScheduleRule": "документальні покази — лише в будні з 09:00",
+    "Id": 3,
+    "Title": "Наша планета",
+    "RunningMinutes": 90
+  },
+  {
+    "$type": "cartoon",
+    "Studio": "Animagrad",
+    "Kind": 2,
+    "KindName": "Мультфільм",
+    "Details": "Студія: Animagrad",
+    "ScheduleRule": "мультфільми показують з 09:00 до 20:00",
+    "Id": 4,
+    "Title": "Мавка. Лісова пісня",
+    "RunningMinutes": 99
+  },
+  {
+    "$type": "movie",
+    "Director": "ара",
+    "AgeLimit": 16,
+    "Kind": 0,
+    "KindName": "Фільм",
+    "Details": "Режисер: ара, 16+",
+    "ScheduleRule": "фільми показують з 09:00",
+    "Id": 5,
+    "Title": "Бетмен",
+    "RunningMinutes": 90
+  },
+  {
+    "$type": "movie",
+    "Director": "ара",
+    "AgeLimit": 16,
+    "Kind": 0,
+    "KindName": "Фільм",
+    "Details": "Режисер: ара, 16+",
+    "ScheduleRule": "фільми показують з 09:00",
+    "Id": 6,
+    "Title": "Ара",
+    "RunningMinutes": 90
+  }
+]

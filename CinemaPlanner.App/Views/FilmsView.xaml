@@ -1,0 +1,53 @@
+<UserControl x:Class="CinemaPlanner.App.Views.FilmsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid Margin="8">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="290" />
+            <ColumnDefinition />
+        </Grid.ColumnDefinitions>
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Margin="0,0,12,0">
+            <StackPanel>
+                <TextBlock Text="Картка фільму" Style="{StaticResource Header}" />
+                <TextBlock Text="Тип" Style="{StaticResource FieldLabel}" />
+                <ComboBox x:Name="KindBox" ItemsSource="{Binding Kinds}" SelectedItem="{Binding Kind}"
+                          DisplayMemberPath="Name" />
+                <TextBlock Text="Назва" Style="{StaticResource FieldLabel}" />
+                <TextBox x:Name="TitleBox"
+                         Text="{Binding Title, UpdateSourceTrigger=PropertyChanged, ValidatesOnNotifyDataErrors=True}" />
+                <TextBlock Text="Тривалість, хв" Style="{StaticResource FieldLabel}" />
+                <TextBox x:Name="MinutesBox"
+                         Text="{Binding Minutes, UpdateSourceTrigger=PropertyChanged, ValidatesOnNotifyDataErrors=True}" />
+                <TextBlock Text="{Binding ExtraLabel}" Style="{StaticResource FieldLabel}" />
+                <TextBox x:Name="ExtraBox" Text="{Binding Extra, UpdateSourceTrigger=PropertyChanged}" />
+                <TextBlock Text="Вікове обмеження (0–18)" Style="{StaticResource FieldLabel}" />
+                <TextBox x:Name="AgeBox" Text="{Binding Age, UpdateSourceTrigger=PropertyChanged}"
+                         IsEnabled="{Binding IsMovie}" />
+                <WrapPanel Margin="0,14,0,0">
+                    <Button x:Name="AddFilmButton" Content="Додати" Command="{Binding AddCommand}" />
+                    <Button x:Name="UpdateFilmButton" Content="Зберегти зміни" Command="{Binding UpdateCommand}" />
+                    <Button x:Name="DeleteFilmButton" Content="Видалити" Command="{Binding DeleteCommand}" />
+                    <Button x:Name="ClearFilmButton" Content="Очистити" Command="{Binding ClearCommand}" />
+                </WrapPanel>
+            </StackPanel>
+        </ScrollViewer>
+        <DockPanel Grid.Column="1">
+            <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,8">
+                <TextBlock Text="Пошук:" VerticalAlignment="Center" Margin="0,0,6,0" />
+                <TextBox x:Name="FilmSearchBox" Width="220"
+                         Text="{Binding Search, UpdateSourceTrigger=PropertyChanged}" />
+                <ComboBox x:Name="FilterKindBox" Width="170" Margin="12,0,0,0" ItemsSource="{Binding FilterKinds}"
+                          SelectedItem="{Binding FilterKind}" DisplayMemberPath="Name" />
+            </StackPanel>
+            <DataGrid x:Name="FilmGrid" ItemsSource="{Binding Films}" SelectedItem="{Binding Selected}">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Назва" Binding="{Binding Title}" Width="*" />
+                    <DataGridTextColumn Header="Тип" Binding="{Binding KindName, Mode=OneWay}" />
+                    <DataGridTextColumn Header="Стрічка, хв" Binding="{Binding RunningMinutes}" />
+                    <DataGridTextColumn Header="Сеанс" Binding="{Binding DurationText, Mode=OneWay}" />
+                    <DataGridTextColumn Header="Додатково" Binding="{Binding Details, Mode=OneWay}" Width="*" />
+                </DataGrid.Columns>
+            </DataGrid>
+        </DockPanel>
+    </Grid>
+</UserControl>
